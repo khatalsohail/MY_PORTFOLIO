@@ -29,6 +29,28 @@
                 --card-bg: #333;
             }
         }
+        :root[data-theme="light"] {
+            --bg-body: #f4f4f4;
+            --bg-main: #fff;
+            --text-color: #111;
+            --header-bg: #000;
+            --header-text: #fff;
+            --nav-link: #111;
+            --bar-bg: #ddd;
+            --bar-fill: #000;
+            --card-bg: #fafafa;
+        }
+        :root[data-theme="dark"] {
+            --bg-body: #1a1a1a;
+            --bg-main: #2d2d2d;
+            --text-color: #f4f4f4;
+            --header-bg: #000;
+            --header-text: #fff;
+            --nav-link: #f4f4f4;
+            --bar-bg: #444;
+            --bar-fill: #fff;
+            --card-bg: #333;
+        }
         html { scroll-behavior: smooth; }
         body {
             font-family: sans-serif;
@@ -75,6 +97,17 @@
             display: inline-block;
         }
         nav a:hover, nav a.active { text-decoration: underline; }
+        .theme-toggle {
+            font-family: sans-serif;
+            font-weight: bold;
+            background: none;
+            color: var(--nav-link);
+            border: 1px solid var(--nav-link);
+            border-radius: 3px;
+            padding: 4px 10px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
         main {
             background: var(--bg-main);
             padding: 30px;
@@ -164,6 +197,7 @@
             main { padding: 20px; }
         }
     </style>
+    <script src="../script.js"></script>
 </head>
 <body>
 
@@ -183,6 +217,7 @@
         <a href="projects.html">projects</a>
         <a href="achievements.html" class="active">achievements</a>
         <a href="contact.html">contact</a>
+        <button type="button" class="theme-toggle" id="theme-toggle">Dark mode</button>
     </nav>
 
     <main>
