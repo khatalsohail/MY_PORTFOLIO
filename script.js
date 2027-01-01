@@ -11,7 +11,7 @@ function readTheme() {
 
 const savedTheme = readTheme();
 if (savedTheme) {
-    root.dataset.theme = savedTheme;
+    root.dataset.theme = readTheme() || "light";
 }
 
 function isDark() {
