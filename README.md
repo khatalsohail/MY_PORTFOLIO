@@ -14,7 +14,7 @@ My personal portfolio website, built with HTML, CSS and JavaScript.
 
 ## Features
 
-- Light and dark mode toggle that remembers your choice
+- Light and dark mode toggle that remembers your choice while the tab is open
 - Contact form that opens a pre-filled email
 - Responsive layout for mobile screens
 
