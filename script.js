@@ -3,7 +3,7 @@ const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
 
 function readTheme() {
     try {
-        return localStorage.getItem("theme");
+        return sessionStorage.getItem("theme");
     } catch (error) {
         return null;
     }
@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
     toggle.addEventListener("click", () => {
         root.dataset.theme = isDark() ? "light" : "dark";
         try {
-            localStorage.setItem("theme", root.dataset.theme);
+            sessionStorage.setItem("theme", root.dataset.theme);
         } catch (error) {}
         updateLabel();
     });
