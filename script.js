@@ -9,10 +9,7 @@ function readTheme() {
     }
 }
 
-const savedTheme = readTheme();
-if (savedTheme) {
-    root.dataset.theme = readTheme() || "light";
-}
+root.dataset.theme = readTheme() || "light";
 
 function isDark() {
     return root.dataset.theme ? root.dataset.theme === "dark" : systemDark.matches;
