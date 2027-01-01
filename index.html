@@ -29,6 +29,28 @@
                 --card-bg: #333;
             }
         }
+        :root[data-theme="light"] {
+            --bg-body: #f4f4f4;
+            --bg-main: #fff;
+            --text-color: #111;
+            --header-bg: #000;
+            --header-text: #fff;
+            --nav-link: #111;
+            --bar-bg: #ddd;
+            --bar-fill: #000;
+            --card-bg: #fafafa;
+        }
+        :root[data-theme="dark"] {
+            --bg-body: #1a1a1a;
+            --bg-main: #2d2d2d;
+            --text-color: #f4f4f4;
+            --header-bg: #000;
+            --header-text: #fff;
+            --nav-link: #f4f4f4;
+            --bar-bg: #444;
+            --bar-fill: #fff;
+            --card-bg: #333;
+        }
         html { scroll-behavior: smooth; }
         body {
             font-family: sans-serif;
@@ -75,6 +97,17 @@
             display: inline-block;
         }
         nav a:hover, nav a.active { text-decoration: underline; }
+        .theme-toggle {
+            font-family: sans-serif;
+            font-weight: bold;
+            background: none;
+            color: var(--nav-link);
+            border: 1px solid var(--nav-link);
+            border-radius: 3px;
+            padding: 4px 10px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
         main {
             background: var(--bg-main);
             padding: 30px;
@@ -163,6 +196,7 @@
             main { padding: 20px; }
         }
     </style>
+    <script src="script.js"></script>
 </head>
 <body>
 
@@ -175,11 +209,12 @@
     </header>
 
     <nav>
-        <a href="lib/index.html" class="active">home</a>
+        <a href="index.html" class="active">home</a>
         <a href="lib/about.html">about</a>
         <a href="lib/projects.html">projects</a>
         <a href="lib/achievements.html">achievements</a>
         <a href="lib/contact.html">contact</a>
+        <button type="button" class="theme-toggle" id="theme-toggle">Dark mode</button>
     </nav>
 
     <main>
@@ -196,26 +231,26 @@
         <section>
             <h2>Quick Look</h2>
             <div class="grid">
-                <div class="card">
-                    <h3>About</h3>
-                    <p>Who I am, my education, skills and hobbies.</p>
-                    <a href="lib/about.html">Read more &rarr;</a>
-                </div>
-                <div class="card">
-                    <h3>Projects</h3>
-                    <p>Web deployments and ESP32 hardware research.</p>
-                    <a href="lib/projects.html">Read more &rarr;</a>
-                </div>
-                <div class="card">
-                    <h3>Achievements</h3>
-                    <p>Hackathons and competitive programming contests.</p>
-                    <a href="lib/achievements.html">Read more &rarr;</a>
-                </div>
-                <div class="card">
-                    <h3>Contact</h3>
-                    <p>Collaborations, questions or just to say hi.</p>
-                    <a href="lib/contact.html">Read more &rarr;</a>
-                </div>
+            <div class="card">
+                <h3>About</h3>
+                <p>Who I am, my education, skills and hobbies.</p>
+                <a href="lib/about.html">Read more &rarr;</a>
+            </div>
+            <div class="card">
+                <h3>Projects</h3>
+                <p>Web deployments and ESP32 hardware research.</p>
+                <a href="lib/projects.html">Read more &rarr;</a>
+            </div>
+            <div class="card">
+                <h3>Achievements</h3>
+                <p>Hackathons and competitive programming contests.</p>
+                <a href="lib/achievements.html">Read more &rarr;</a>
+            </div>
+            <div class="card">
+                <h3>Contact</h3>
+                <p>Collaborations, questions or just to say hi.</p>
+                <a href="lib/contact.html">Read more &rarr;</a>
+            </div>
             </div>
         </section>
     </main>
